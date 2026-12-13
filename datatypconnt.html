@@ -1,0 +1,60 @@
+<html>
+    <head>
+        <title>Datatypes of JS</title>
+    </head>
+    <body>
+        <h1 style="color: rgb(189, 5, 5);">Javascript Datatypes</h1>
+        <div id="output"></div>
+        <script>
+            function show(text){
+                document.getElementById("output").innerHTML+=text+"<br>";
+            }
+                let Sname="sri";
+                let vehicle="roxx";
+                show("Name is:"+Sname);
+                show("MY car is Mahindhra-"+vehicle);
+
+                //Number
+                let age=20;
+                let price=35.6;
+                show("\nNumber -"+age);
+                show("cool drinks -"+price)
+
+
+                //Boolean
+                let isPass=true;
+                let isOnline=false;
+                show("\nPassed: "+isPass);
+                show("online: "+isOnline);
+
+                //Undefined
+                let box;
+                show("\nbox -"+box);
+
+                //Null
+                let car="null";
+                show("\nNUll-"+car);
+
+                //Symbol
+                let id=Symbol('id');
+                show("\n Symbol -"+id.toString());
+
+                //bignum
+                let bigNumber=1234564564321789056798769876780265360274274954321n;
+                show("\nNUM -"+bigNumber);
+
+                //Object
+                let Cricket={
+                    team:"SRH",
+                    cup:2016,
+                    captain:"David warner"
+                };
+                show("\nIPL cricket ="+JSON.stringify(Cricket));
+
+                //Array
+                let color=['orange','white','green','blue'];
+                show("\ncolors ="+color);
+                show("Leaves color"+color[2]);
+        </script>
+    </body>
+</html>
