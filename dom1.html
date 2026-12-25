@@ -1,0 +1,106 @@
+<!-- getElementById -->
+<h1 id="heading">Hello friends......</h1>
+<script>
+let result0=document.getElementById("heading");
+console.log(result0);
+</script>
+
+
+<!-- getElementByClass -->
+<body>
+    <p class="s1">hello welcome to the page</p>
+    <p class="s1">Guys are you exited</p>
+<script>
+    let res=document.getElementsByClassName("s1");
+        console.log(res);
+</script>
+</body>
+
+
+<!-- getElementsByTagName -->
+<p>First paragraph</p>
+<p>Second paragraph</p>
+<script>
+let result1=document.getElementByTagName("p");
+console.log(result1);
+</script>
+
+
+<!-- querySelector -->
+<h1 class="sai">srikar</h1>
+<p Id="sam">sirism</p>
+<script>
+let result2=document.querySelector("#sam");
+let result3=document.querySelector(".sai");
+console.log(result2);
+console.log(result3);
+</script>
+
+
+<!-- querySelectorAll -->
+<p class="text">Hello</p>
+<p class="text">Welcome</p>
+<p class="text">JavaScript</p>
+<script>
+    let result = document.querySelectorAll(".text");
+console.log(result);
+</script>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM DEMO</title>
+</head>
+<body>
+    <h1 id="title">Welcome:</h1>
+    <p id="msg">This is DOM demo info</p>
+    <button id="changeBtn">change text</button>
+    <button id="styleBtn">change style</button>
+    <button id="createBtn">create element</button>
+    <button id="removeBtn">remove element</button>
+    <div id="box" style="margin-top: 15px; padding: 10px;border:1px solid black">
+        <p id="innerText">This is innerText</p>
+    </div> 
+<script>
+    const title=document.getElementById("title");
+    const msg=document.querySelector("#msg");
+    const box=document.getElementById("box");
+    //change Text
+    document.getElementById("changeBtn").addEventListener("click",function(){
+        title.textContent="text changed!";
+        msg.innerHTML="<b>updated by innerHTML</b>"
+    });
+
+    //change style
+    document.getElementById("styleBtn").addEventListener("click",function(){
+        title.style.color="red";
+        box.style.backgroundColor="green";
+        msg.style.fontSize="20px";
+        
+    });
+
+    //create and append element
+    document.getElementById("createBtn").addEventListener("click",function(){
+    const newP=document.createElement("p");
+    newP.textContent="iam newly created!";
+    newP.setAttribute("class","new-item");
+    box.appendChild(newP); 
+    console.log("New element created....");  
+});
+
+    //remove element
+    document.getElementById("removeBtn").addEventListener("click",function(){
+          const inner = document.querySelector(".new-item");
+
+        if (inner) {
+            inner.remove();
+            console.log("Element removed....");
+        }
+    });
+</script>       
+</body>
+</html>
+
