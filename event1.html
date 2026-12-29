@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="title">Event demo</h2>
+    <button id="clickBtn">Click Events</button>
+    <input id="namebox" type="text" placeholder="TypeSomething..."/>
+    
+    <form id="myForm">
+        <input type="text" placeholder="Enter name"/>
+        <button type="Submit">Submit Form</button>
+    </form>
+    <script>
+        //Click events
+        document.getElementById("clickBtn").addEventListener("click",function(){
+            console.log("click event triggered");
+            document.getElementById("heading").textContent="clicked";
+        });
+
+
+        //dbclick
+        // document.getElementById("dblBtn").addEventListener("dblclick",function(){
+        //     console.log("Double event clicked!");
+        // });
+
+
+
+            //keydown Event
+        document.getElementById("namebox").addEventListener("keydown",function(e){
+            console.log("key pressed=",e.key);
+        });
+
+
+        //input events
+        document.getElementById("namebox").addEventListener("input",function(){
+            console.log("current value=",this.value);
+        });
+
+
+        //submit event
+        document.getElementById("myForm").addEventListener("submit",function(e){
+            e.preventDefault();
+            console.log("Form submitted!....!");
+        });
+
+
+        //load event
+        window.addEventListener("load",function(){
+            console.log("page fully loaded....");
+        });
+    </script>
+</body>
+</html>
